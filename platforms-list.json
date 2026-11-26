@@ -56252,8 +56252,8 @@
       "platform": "1",
       "track": "3",
       "location": [
-        19.8795953,
-        49.6308091
+        19.8796673,
+        49.6308092
       ],
       "exact_location": true,
       "single_track_platform": false
@@ -56264,8 +56264,8 @@
       "platform": "1",
       "track": "1",
       "location": [
-        19.8795181,
-        49.6308891
+        19.8796693,
+        49.6308909
       ],
       "exact_location": true,
       "single_track_platform": false
@@ -56278,10 +56278,10 @@
       "platform": "1",
       "track": "1",
       "location": [
-        19.9004584,
-        49.6125553
+        19.9004022,
+        49.6125526
       ],
-      "exact_location": false,
+      "exact_location": true,
       "single_track_platform": true
     }
   ],
