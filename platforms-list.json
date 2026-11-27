@@ -3111,8 +3111,8 @@
       "platform": "1",
       "track": "2",
       "location": [
-        14.9447418,
-        52.3266652
+        14.944743,
+        52.3266735
       ],
       "exact_location": true,
       "single_track_platform": false
@@ -3123,8 +3123,8 @@
       "platform": "1",
       "track": "4",
       "location": [
-        14.9447496,
-        52.3265809
+        14.9447582,
+        52.3265884
       ],
       "exact_location": true,
       "single_track_platform": false
@@ -3135,8 +3135,8 @@
       "platform": "2",
       "track": "3",
       "location": [
-        14.9477143,
-        52.32691
+        14.9477205,
+        52.326916
       ],
       "exact_location": true,
       "single_track_platform": false
@@ -3147,8 +3147,8 @@
       "platform": "2",
       "track": "1",
       "location": [
-        14.9477239,
-        52.3268266
+        14.9477251,
+        52.3268319
       ],
       "exact_location": true,
       "single_track_platform": false
@@ -6615,10 +6615,10 @@
       "platform": "1",
       "track": "1",
       "location": [
-        19.920445,
-        49.5899556
+        19.920287,
+        49.5897739
       ],
-      "exact_location": false,
+      "exact_location": true,
       "single_track_platform": true
     }
   ],
