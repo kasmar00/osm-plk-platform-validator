@@ -2537,25 +2537,13 @@
       "station_name": "Biesal",
       "operator": "PLK",
       "platform": "2",
-      "track": "4",
-      "location": [
-        20.1926687,
-        53.720086
-      ],
-      "exact_location": false,
-      "single_track_platform": false
-    },
-    {
-      "station_name": "Biesal",
-      "operator": "PLK",
-      "platform": "2",
       "track": "2",
       "location": [
         20.1929039,
         53.7201486
       ],
       "exact_location": true,
-      "single_track_platform": false
+      "single_track_platform": true
     }
   ],
   "biesowice": [
@@ -3983,10 +3971,10 @@
       "platform": "1",
       "track": "1",
       "location": [
-        20.5268713,
-        52.189889
+        20.5253308,
+        52.1900758
       ],
-      "exact_location": false,
+      "exact_location": true,
       "single_track_platform": true
     },
     {
@@ -3995,10 +3983,10 @@
       "platform": "2",
       "track": "2",
       "location": [
-        20.5268713,
-        52.189889
+        20.5285377,
+        52.1896792
       ],
-      "exact_location": false,
+      "exact_location": true,
       "single_track_platform": true
     }
   ],
@@ -5168,18 +5156,6 @@
       ],
       "exact_location": true,
       "single_track_platform": true
-    },
-    {
-      "station_name": "Bukowina Sycowska",
-      "operator": "PLK",
-      "platform": "2",
-      "track": "3",
-      "location": [
-        17.5831679,
-        51.3881891
-      ],
-      "exact_location": true,
-      "single_track_platform": true
     }
   ],
   "bukowno": [
@@ -5451,18 +5427,6 @@
     }
   ],
   "bydgoszcz-fordon": [
-    {
-      "station_name": "Bydgoszcz Fordon",
-      "operator": "PLK",
-      "platform": "1",
-      "track": "4",
-      "location": [
-        18.1579825,
-        53.1465739
-      ],
-      "exact_location": true,
-      "single_track_platform": true
-    },
     {
       "station_name": "Bydgoszcz Fordon",
       "operator": "PLK",
@@ -6803,6 +6767,20 @@
       "single_track_platform": true
     }
   ],
+  "chelchy": [
+    {
+      "station_name": "Chełchy",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "1",
+      "location": [
+        22.4572989,
+        53.8872589
+      ],
+      "exact_location": false,
+      "single_track_platform": true
+    }
+  ],
   "chelm": [
     {
       "station_name": "Chełm",
@@ -7098,6 +7076,32 @@
       ],
       "exact_location": true,
       "single_track_platform": true
+    }
+  ],
+  "chmielnik": [
+    {
+      "station_name": "Chmielnik",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "1",
+      "location": [
+        20.7474184,
+        50.6059549
+      ],
+      "exact_location": false,
+      "single_track_platform": false
+    },
+    {
+      "station_name": "Chmielnik",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "2",
+      "location": [
+        20.7474184,
+        50.6059549
+      ],
+      "exact_location": false,
+      "single_track_platform": false
     }
   ],
   "chmielniki-bydgoskie": [
@@ -10157,6 +10161,18 @@
       ],
       "exact_location": true,
       "single_track_platform": true
+    },
+    {
+      "station_name": "Czerwionka",
+      "operator": "PLK",
+      "platform": "2",
+      "track": "3",
+      "location": [
+        18.6852063,
+        50.1488125
+      ],
+      "exact_location": true,
+      "single_track_platform": true
     }
   ],
   "czerwionka-debiensko": [
@@ -10562,12 +10578,12 @@
       "station_name": "Częstochowa Raków",
       "operator": "PLK",
       "platform": "1",
-      "track": "85",
+      "track": "3",
       "location": [
-        19.1555507,
-        50.7873563
+        19.1554329,
+        50.7876286
       ],
-      "exact_location": true,
+      "exact_location": false,
       "single_track_platform": false
     },
     {
@@ -10696,7 +10712,19 @@
         52.6824722
       ],
       "exact_location": false,
-      "single_track_platform": true
+      "single_track_platform": false
+    },
+    {
+      "station_name": "Dalekie",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "2",
+      "location": [
+        21.4943451,
+        52.6824722
+      ],
+      "exact_location": false,
+      "single_track_platform": false
     }
   ],
   "daleszewo": [
@@ -11600,6 +11628,26 @@
         53.6677352
       ],
       "exact_location": true,
+      "single_track_platform": true
+    }
+  ],
+  "dopiewiec": [
+    {
+      "station_name": "Dopiewiec",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "1",
+      "location": null,
+      "exact_location": false,
+      "single_track_platform": true
+    },
+    {
+      "station_name": "Dopiewiec",
+      "operator": "PLK",
+      "platform": "2",
+      "track": "2",
+      "location": null,
+      "exact_location": false,
       "single_track_platform": true
     }
   ],
@@ -12697,10 +12745,10 @@
       "station_name": "Dąbrowa Górnicza",
       "operator": "PLK",
       "platform": "1",
-      "track": "2",
+      "track": "4",
       "location": [
-        19.1848009,
-        50.3303308
+        19.184781,
+        50.3302861
       ],
       "exact_location": true,
       "single_track_platform": true
@@ -13991,12 +14039,12 @@
       "station_name": "Gardeja",
       "operator": "PLK",
       "platform": "1",
-      "track": "2",
+      "track": "3",
       "location": [
-        18.933391,
-        53.5913612
+        18.9334602,
+        53.5913864
       ],
-      "exact_location": false,
+      "exact_location": true,
       "single_track_platform": false
     }
   ],
@@ -15669,25 +15717,25 @@
       "station_name": "Gliwice Łabędy",
       "operator": "PLK",
       "platform": "1",
-      "track": "2",
-      "location": [
-        18.6199994,
-        50.3414913
-      ],
-      "exact_location": true,
-      "single_track_platform": false
-    },
-    {
-      "station_name": "Gliwice Łabędy",
-      "operator": "PLK",
-      "platform": "1",
       "track": "1",
       "location": [
         18.6215168,
         50.3405381
       ],
       "exact_location": true,
-      "single_track_platform": false
+      "single_track_platform": true
+    },
+    {
+      "station_name": "Gliwice Łabędy",
+      "operator": "PLK",
+      "platform": "2",
+      "track": "2",
+      "location": [
+        18.6199994,
+        50.3414913
+      ],
+      "exact_location": true,
+      "single_track_platform": true
     },
     {
       "station_name": "Gliwice Łabędy",
@@ -16830,7 +16878,7 @@
       "station_name": "Gołańcz",
       "operator": "PLK",
       "platform": "1",
-      "track": "3",
+      "track": "1",
       "location": [
         17.3052103,
         52.9473189
@@ -17352,6 +17400,20 @@
       "location": [
         23.2581049,
         52.6478033
+      ],
+      "exact_location": false,
+      "single_track_platform": true
+    }
+  ],
+  "grocholin": [
+    {
+      "station_name": "Grocholin",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "1",
+      "location": [
+        17.4551376,
+        52.9777935
       ],
       "exact_location": false,
       "single_track_platform": true
@@ -18158,7 +18220,19 @@
         52.8891028
       ],
       "exact_location": true,
-      "single_track_platform": true
+      "single_track_platform": false
+    },
+    {
+      "station_name": "Grylewo",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "3",
+      "location": [
+        17.2279493,
+        52.8891032
+      ],
+      "exact_location": true,
+      "single_track_platform": false
     }
   ],
   "gryzliny": [
@@ -18552,25 +18626,13 @@
       "station_name": "Góra Kalwaria",
       "operator": "PLK",
       "platform": "1",
-      "track": "1",
+      "track": "6",
       "location": [
-        21.1929846,
-        51.9891809
+        21.1929475,
+        51.9892368
       ],
-      "exact_location": true,
-      "single_track_platform": false
-    },
-    {
-      "station_name": "Góra Kalwaria",
-      "operator": "PLK",
-      "platform": "1",
-      "track": "2",
-      "location": [
-        21.1929226,
-        51.9892923
-      ],
-      "exact_location": true,
-      "single_track_platform": false
+      "exact_location": false,
+      "single_track_platform": true
     }
   ],
   "gorazdze": [
@@ -19910,7 +19972,19 @@
         49.6885245
       ],
       "exact_location": false,
-      "single_track_platform": true
+      "single_track_platform": false
+    },
+    {
+      "station_name": "Hucisko",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "2",
+      "location": [
+        19.4074103,
+        49.6885245
+      ],
+      "exact_location": false,
+      "single_track_platform": false
     }
   ],
   "hurko": [
@@ -20876,6 +20950,18 @@
       "location": [
         15.1811077,
         51.5673087
+      ],
+      "exact_location": true,
+      "single_track_platform": true
+    },
+    {
+      "station_name": "Jankowa Żagańska",
+      "operator": "PLK",
+      "platform": "5",
+      "track": "5",
+      "location": [
+        15.181196,
+        51.5673113
       ],
       "exact_location": true,
       "single_track_platform": true
@@ -22906,13 +22992,37 @@
       "station_name": "Jełowa",
       "operator": "PLK",
       "platform": "1",
+      "track": "1",
+      "location": [
+        18.04667,
+        50.7941316
+      ],
+      "exact_location": true,
+      "single_track_platform": true
+    },
+    {
+      "station_name": "Jełowa",
+      "operator": "PLK",
+      "platform": "2",
       "track": "2",
       "location": [
         18.0465739,
         50.7937953
       ],
       "exact_location": true,
-      "single_track_platform": true
+      "single_track_platform": false
+    },
+    {
+      "station_name": "Jełowa",
+      "operator": "PLK",
+      "platform": "2",
+      "track": "4",
+      "location": [
+        18.0464455,
+        50.7938644
+      ],
+      "exact_location": true,
+      "single_track_platform": false
     }
   ],
   "jezewo": [
@@ -24839,6 +24949,32 @@
       "single_track_platform": true
     }
   ],
+  "kcynia": [
+    {
+      "station_name": "Kcynia",
+      "operator": "PLK",
+      "platform": "2",
+      "track": "1",
+      "location": [
+        17.5009644,
+        52.9957755
+      ],
+      "exact_location": false,
+      "single_track_platform": false
+    },
+    {
+      "station_name": "Kcynia",
+      "operator": "PLK",
+      "platform": "2",
+      "track": "2",
+      "location": [
+        17.5009644,
+        52.9957755
+      ],
+      "exact_location": false,
+      "single_track_platform": false
+    }
+  ],
   "kiekrz": [
     {
       "station_name": "Kiekrz",
@@ -25156,6 +25292,20 @@
         50.6077702
       ],
       "exact_location": true,
+      "single_track_platform": true
+    }
+  ],
+  "kijewo": [
+    {
+      "station_name": "Kijewo",
+      "operator": "PLK",
+      "platform": "2",
+      "track": "1",
+      "location": [
+        22.497307,
+        53.9240193
+      ],
+      "exact_location": false,
       "single_track_platform": true
     }
   ],
@@ -25660,6 +25810,18 @@
       "station_name": "Kobylnica Słupska",
       "operator": "PLK",
       "platform": "1",
+      "track": "1",
+      "location": [
+        16.9861303,
+        54.4424035
+      ],
+      "exact_location": true,
+      "single_track_platform": true
+    },
+    {
+      "station_name": "Kobylnica Słupska",
+      "operator": "PLK",
+      "platform": "2",
       "track": "1",
       "location": [
         16.9861303,
@@ -27441,6 +27603,30 @@
     {
       "station_name": "Kozłów",
       "operator": "PLK",
+      "platform": "1",
+      "track": "6",
+      "location": [
+        20.0126267,
+        50.4751121
+      ],
+      "exact_location": true,
+      "single_track_platform": false
+    },
+    {
+      "station_name": "Kozłów",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "4",
+      "location": [
+        20.0124854,
+        50.4751472
+      ],
+      "exact_location": true,
+      "single_track_platform": false
+    },
+    {
+      "station_name": "Kozłów",
+      "operator": "PLK",
       "platform": "2",
       "track": "5",
       "location": [
@@ -27981,6 +28167,18 @@
       ],
       "exact_location": true,
       "single_track_platform": false
+    },
+    {
+      "station_name": "Kraków Batowice",
+      "operator": "PLK",
+      "platform": "4",
+      "track": "8",
+      "location": [
+        19.9947028,
+        50.1071919
+      ],
+      "exact_location": true,
+      "single_track_platform": true
     }
   ],
   "krakow-biezanow": [
@@ -29198,7 +29396,7 @@
       "station_name": "Kretki",
       "operator": "PLK",
       "platform": "2",
-      "track": "2",
+      "track": "3",
       "location": null,
       "exact_location": false,
       "single_track_platform": false
@@ -29329,6 +29527,30 @@
       ],
       "exact_location": true,
       "single_track_platform": true
+    },
+    {
+      "station_name": "Krosno Odrzańskie",
+      "operator": "PLK",
+      "platform": "2",
+      "track": "2",
+      "location": [
+        15.0936665,
+        52.031941
+      ],
+      "exact_location": false,
+      "single_track_platform": false
+    },
+    {
+      "station_name": "Krosno Odrzańskie",
+      "operator": "PLK",
+      "platform": "2",
+      "track": "6",
+      "location": [
+        15.0936665,
+        52.031941
+      ],
+      "exact_location": false,
+      "single_track_platform": false
     }
   ],
   "krosno-polanka": [
@@ -31304,8 +31526,8 @@
     {
       "station_name": "Kępie Zaleszańskie",
       "operator": "PLK",
-      "platform": "2",
-      "track": "2",
+      "platform": "1",
+      "track": "1",
       "location": [
         21.9019673,
         50.6328745
@@ -36068,6 +36290,18 @@
       "station_name": "Miechów",
       "operator": "PLK",
       "platform": "1",
+      "track": "4",
+      "location": [
+        20.0111346,
+        50.354072
+      ],
+      "exact_location": true,
+      "single_track_platform": true
+    },
+    {
+      "station_name": "Miechów",
+      "operator": "PLK",
+      "platform": "2",
       "track": "2",
       "location": [
         20.0110658,
@@ -36079,7 +36313,7 @@
     {
       "station_name": "Miechów",
       "operator": "PLK",
-      "platform": "1",
+      "platform": "2",
       "track": "1",
       "location": [
         20.0109416,
@@ -36087,18 +36321,6 @@
       ],
       "exact_location": true,
       "single_track_platform": false
-    },
-    {
-      "station_name": "Miechów",
-      "operator": "PLK",
-      "platform": "2",
-      "track": "4",
-      "location": [
-        20.0111346,
-        50.354072
-      ],
-      "exact_location": true,
-      "single_track_platform": true
     },
     {
       "station_name": "Miechów",
@@ -36686,25 +36908,25 @@
       "station_name": "Milówka",
       "operator": "PLK",
       "platform": "1",
-      "track": "1",
+      "track": "",
       "location": [
-        19.0935492,
-        49.5550153
+        19.0936218,
+        49.5549979
       ],
-      "exact_location": false,
-      "single_track_platform": false
+      "exact_location": true,
+      "single_track_platform": true
     },
     {
       "station_name": "Milówka",
       "operator": "PLK",
-      "platform": "1",
-      "track": "3",
+      "platform": "2",
+      "track": "",
       "location": [
-        19.0935492,
-        49.5550153
+        19.0936218,
+        49.5549979
       ],
-      "exact_location": false,
-      "single_track_platform": false
+      "exact_location": true,
+      "single_track_platform": true
     }
   ],
   "milowka-zabawa": [
@@ -36900,19 +37122,19 @@
         51.4010511
       ],
       "exact_location": false,
-      "single_track_platform": true
+      "single_track_platform": false
     },
     {
       "station_name": "Międzybórz",
       "operator": "PLK",
-      "platform": "2",
+      "platform": "1",
       "track": "3",
       "location": [
         17.6529599,
         51.4010511
       ],
       "exact_location": false,
-      "single_track_platform": true
+      "single_track_platform": false
     }
   ],
   "miedzyborz-sycowski": [
@@ -41334,67 +41556,52 @@
       "single_track_platform": true
     }
   ],
-  "oborniki-wielkopolskie": [
+  "oborniki": [
     {
-      "station_name": "Oborniki Wielkopolskie",
+      "station_name": "Oborniki",
       "operator": "PLK",
       "platform": "1",
       "track": "4",
-      "location": [
-        16.8303342,
-        52.6579913
-      ],
-      "exact_location": true,
+      "location": null,
+      "exact_location": false,
       "single_track_platform": true
     },
     {
-      "station_name": "Oborniki Wielkopolskie",
+      "station_name": "Oborniki",
       "operator": "PLK",
       "platform": "2",
       "track": "1",
-      "location": [
-        16.8308539,
-        52.6580996
-      ],
-      "exact_location": true,
+      "location": null,
+      "exact_location": false,
       "single_track_platform": false
     },
     {
-      "station_name": "Oborniki Wielkopolskie",
+      "station_name": "Oborniki",
       "operator": "PLK",
       "platform": "2",
       "track": "2",
-      "location": [
-        16.8304875,
-        52.658017
-      ],
-      "exact_location": true,
+      "location": null,
+      "exact_location": false,
       "single_track_platform": false
     }
   ],
-  "oborniki-wielkopolskie-miasto": [
+  "oborniki-miasto": [
     {
-      "station_name": "Oborniki Wielkopolskie Miasto",
+      "station_name": "Oborniki Miasto",
       "operator": "PLK",
       "platform": "1",
       "track": "2",
-      "location": [
-        16.8202508,
-        52.6457772
-      ],
-      "exact_location": true,
+      "location": null,
+      "exact_location": false,
       "single_track_platform": true
     },
     {
-      "station_name": "Oborniki Wielkopolskie Miasto",
+      "station_name": "Oborniki Miasto",
       "operator": "PLK",
       "platform": "2",
       "track": "1",
-      "location": [
-        16.8202939,
-        52.6457754
-      ],
-      "exact_location": true,
+      "location": null,
+      "exact_location": false,
       "single_track_platform": true
     }
   ],
@@ -41764,6 +41971,32 @@
       ],
       "exact_location": true,
       "single_track_platform": true
+    }
+  ],
+  "olecko": [
+    {
+      "station_name": "Olecko",
+      "operator": "PLK",
+      "platform": "2",
+      "track": "1",
+      "location": [
+        22.494721,
+        54.0340827
+      ],
+      "exact_location": false,
+      "single_track_platform": false
+    },
+    {
+      "station_name": "Olecko",
+      "operator": "PLK",
+      "platform": "2",
+      "track": "2",
+      "location": [
+        22.494721,
+        54.0340827
+      ],
+      "exact_location": false,
+      "single_track_platform": false
     }
   ],
   "olesno-laskie": [
@@ -46811,6 +47044,17 @@
       "single_track_platform": true
     }
   ],
+  "podlesie-tuczepy": [
+    {
+      "station_name": "Podlesie Tuczępy",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "1",
+      "location": null,
+      "exact_location": false,
+      "single_track_platform": true
+    }
+  ],
   "podlesiec": [
     {
       "station_name": "Podlesiec",
@@ -47110,6 +47354,70 @@
       "location": [
         20.6971411,
         52.1218359
+      ],
+      "exact_location": true,
+      "single_track_platform": true
+    }
+  ],
+  "police": [
+    {
+      "station_name": "Police",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "1",
+      "location": [
+        14.5665255,
+        53.5487684
+      ],
+      "exact_location": true,
+      "single_track_platform": true
+    },
+    {
+      "station_name": "Police",
+      "operator": "PLK",
+      "platform": "2",
+      "track": "2",
+      "location": [
+        14.5664567,
+        53.5487554
+      ],
+      "exact_location": true,
+      "single_track_platform": false
+    },
+    {
+      "station_name": "Police",
+      "operator": "PLK",
+      "platform": "2",
+      "track": "6",
+      "location": [
+        14.5665188,
+        53.5487024
+      ],
+      "exact_location": false,
+      "single_track_platform": false
+    }
+  ],
+  "police-dabrowka": [
+    {
+      "station_name": "Police Dąbrówka",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "1",
+      "location": [
+        14.5706727,
+        53.5418603
+      ],
+      "exact_location": true,
+      "single_track_platform": true
+    },
+    {
+      "station_name": "Police Dąbrówka",
+      "operator": "PLK",
+      "platform": "2",
+      "track": "2",
+      "location": [
+        14.570608,
+        53.5418423
       ],
       "exact_location": true,
       "single_track_platform": true
@@ -47518,26 +47826,14 @@
     {
       "station_name": "Potęgowo",
       "operator": "PLK",
-      "platform": "2",
-      "track": "3",
+      "platform": "1",
+      "track": "2",
       "location": [
-        17.4889887,
-        54.4849982
+        17.4872255,
+        54.4850045
       ],
       "exact_location": true,
-      "single_track_platform": false
-    },
-    {
-      "station_name": "Potęgowo",
-      "operator": "PLK",
-      "platform": "2",
-      "track": "1",
-      "location": [
-        17.4889599,
-        54.4848915
-      ],
-      "exact_location": true,
-      "single_track_platform": false
+      "single_track_platform": true
     }
   ],
   "powalki": [
@@ -48160,6 +48456,28 @@
       ],
       "exact_location": true,
       "single_track_platform": false
+    }
+  ],
+  "polaniec": [
+    {
+      "station_name": "Połaniec",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "7",
+      "location": null,
+      "exact_location": false,
+      "single_track_platform": true
+    }
+  ],
+  "polaniec-polnocny": [
+    {
+      "station_name": "Połaniec Północny",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "1",
+      "location": null,
+      "exact_location": false,
+      "single_track_platform": true
     }
   ],
   "prabuty": [
@@ -48796,18 +49114,6 @@
     {
       "station_name": "Przetycz",
       "operator": "PLK",
-      "platform": "1",
-      "track": "2",
-      "location": [
-        21.5511326,
-        52.7690624
-      ],
-      "exact_location": false,
-      "single_track_platform": true
-    },
-    {
-      "station_name": "Przetycz",
-      "operator": "PLK",
       "platform": "2",
       "track": "1",
       "location": [
@@ -48815,7 +49121,19 @@
         52.7690624
       ],
       "exact_location": false,
-      "single_track_platform": true
+      "single_track_platform": false
+    },
+    {
+      "station_name": "Przetycz",
+      "operator": "PLK",
+      "platform": "2",
+      "track": "2",
+      "location": [
+        21.5511326,
+        52.7690624
+      ],
+      "exact_location": false,
+      "single_track_platform": false
     }
   ],
   "przeworsk": [
@@ -50477,6 +50795,20 @@
       "single_track_platform": false
     }
   ],
+  "raczyce": [
+    {
+      "station_name": "Raczyce",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "1",
+      "location": [
+        20.8788341,
+        50.5745995
+      ],
+      "exact_location": false,
+      "single_track_platform": true
+    }
+  ],
   "raclawice-laskie": [
     {
       "station_name": "Racławice Śląskie",
@@ -51274,25 +51606,25 @@
       "station_name": "Rajcza",
       "operator": "PLK",
       "platform": "1",
-      "track": "1",
+      "track": "",
       "location": [
         19.1122173,
         49.5171209
       ],
       "exact_location": false,
-      "single_track_platform": false
+      "single_track_platform": true
     },
     {
       "station_name": "Rajcza",
       "operator": "PLK",
-      "platform": "1",
-      "track": "3",
+      "platform": "2",
+      "track": "",
       "location": [
-        19.1121641,
-        49.5170954
+        19.1122173,
+        49.5171209
       ],
-      "exact_location": true,
-      "single_track_platform": false
+      "exact_location": false,
+      "single_track_platform": true
     }
   ],
   "rajcza-centrum": [
@@ -52411,18 +52743,24 @@
       "single_track_platform": true
     }
   ],
-  "roszkowo-wagrowieckie": [
+  "roszkowo": [
     {
-      "station_name": "Roszkowo Wągrowieckie",
+      "station_name": "Roszkowo",
       "operator": "PLK",
       "platform": "1",
       "track": "1",
-      "location": [
-        17.1762825,
-        52.7088348
-      ],
-      "exact_location": true,
-      "single_track_platform": true
+      "location": null,
+      "exact_location": false,
+      "single_track_platform": false
+    },
+    {
+      "station_name": "Roszkowo",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "2",
+      "location": null,
+      "exact_location": false,
+      "single_track_platform": false
     }
   ],
   "roszkow-raciborski": [
@@ -53927,6 +54265,18 @@
     {
       "station_name": "Rypin",
       "operator": "PLK",
+      "platform": "1",
+      "track": "2",
+      "location": [
+        19.4276249,
+        53.0685895
+      ],
+      "exact_location": false,
+      "single_track_platform": true
+    },
+    {
+      "station_name": "Rypin",
+      "operator": "PLK",
       "platform": "2",
       "track": "1",
       "location": [
@@ -55248,10 +55598,10 @@
       "platform": "1",
       "track": "1",
       "location": [
-        20.4675803,
-        52.196476
+        20.4656445,
+        52.1967091
       ],
-      "exact_location": false,
+      "exact_location": true,
       "single_track_platform": true
     },
     {
@@ -55260,10 +55610,10 @@
       "platform": "2",
       "track": "2",
       "location": [
-        20.4675803,
-        52.196476
+        20.4695198,
+        52.1962401
       ],
-      "exact_location": false,
+      "exact_location": true,
       "single_track_platform": true
     }
   ],
@@ -56182,18 +56532,6 @@
       "station_name": "Skarżysko-Kamienna",
       "operator": "PLK",
       "platform": "1",
-      "track": "3",
-      "location": [
-        20.8818981,
-        51.1162712
-      ],
-      "exact_location": true,
-      "single_track_platform": true
-    },
-    {
-      "station_name": "Skarżysko-Kamienna",
-      "operator": "PLK",
-      "platform": "1a",
       "track": "7",
       "location": [
         20.8784258,
@@ -56206,49 +56544,61 @@
       "station_name": "Skarżysko-Kamienna",
       "operator": "PLK",
       "platform": "2",
+      "track": "3",
+      "location": [
+        20.8818981,
+        51.1162712
+      ],
+      "exact_location": true,
+      "single_track_platform": true
+    },
+    {
+      "station_name": "Skarżysko-Kamienna",
+      "operator": "PLK",
+      "platform": "3",
       "track": "1",
       "location": [
         20.8819378,
         51.116231
       ],
       "exact_location": true,
-      "single_track_platform": false
+      "single_track_platform": true
     },
     {
       "station_name": "Skarżysko-Kamienna",
       "operator": "PLK",
-      "platform": "2",
+      "platform": "4",
       "track": "2",
       "location": [
         20.8820744,
         51.1161588
       ],
       "exact_location": true,
-      "single_track_platform": false
+      "single_track_platform": true
     },
     {
       "station_name": "Skarżysko-Kamienna",
       "operator": "PLK",
-      "platform": "3",
+      "platform": "5",
       "track": "6",
       "location": [
         20.8821519,
         51.1160742
       ],
       "exact_location": true,
-      "single_track_platform": false
+      "single_track_platform": true
     },
     {
       "station_name": "Skarżysko-Kamienna",
       "operator": "PLK",
-      "platform": "3",
+      "platform": "6",
       "track": "8",
       "location": [
         20.8822452,
         51.1159835
       ],
       "exact_location": true,
-      "single_track_platform": false
+      "single_track_platform": true
     }
   ],
   "skawa": [
@@ -59191,6 +59541,40 @@
       "single_track_platform": true
     }
   ],
+  "staszow": [
+    {
+      "station_name": "Staszów",
+      "operator": "PLK",
+      "platform": "2",
+      "track": "2",
+      "location": null,
+      "exact_location": false,
+      "single_track_platform": false
+    },
+    {
+      "station_name": "Staszów",
+      "operator": "PLK",
+      "platform": "2",
+      "track": "1",
+      "location": null,
+      "exact_location": false,
+      "single_track_platform": false
+    }
+  ],
+  "staszow-wschodni": [
+    {
+      "station_name": "Staszów Wschodni",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "1",
+      "location": [
+        21.1788594,
+        50.5555085
+      ],
+      "exact_location": false,
+      "single_track_platform": true
+    }
+  ],
   "staw-kunowski": [
     {
       "station_name": "Staw Kunowski",
@@ -60182,6 +60566,20 @@
         52.539164
       ],
       "exact_location": true,
+      "single_track_platform": true
+    }
+  ],
+  "studzienki": [
+    {
+      "station_name": "Studzienki",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "1",
+      "location": [
+        17.5731357,
+        53.0721618
+      ],
+      "exact_location": false,
       "single_track_platform": true
     }
   ],
@@ -61521,6 +61919,58 @@
       "single_track_platform": true
     }
   ],
+  "szczecin-cmentarz-centralny": [
+    {
+      "station_name": "Szczecin Cmentarz Centralny",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "1",
+      "location": [
+        14.527254,
+        53.4220625
+      ],
+      "exact_location": true,
+      "single_track_platform": true
+    },
+    {
+      "station_name": "Szczecin Cmentarz Centralny",
+      "operator": "PLK",
+      "platform": "2",
+      "track": "2",
+      "location": [
+        14.5271826,
+        53.4220566
+      ],
+      "exact_location": true,
+      "single_track_platform": true
+    }
+  ],
+  "szczecin-drzetowo": [
+    {
+      "station_name": "Szczecin Drzetowo",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "1",
+      "location": [
+        14.5696607,
+        53.4493779
+      ],
+      "exact_location": true,
+      "single_track_platform": true
+    },
+    {
+      "station_name": "Szczecin Drzetowo",
+      "operator": "PLK",
+      "platform": "2",
+      "track": "2",
+      "location": [
+        14.5696041,
+        53.4493933
+      ],
+      "exact_location": true,
+      "single_track_platform": true
+    }
+  ],
   "szczecin-dunikowo": [
     {
       "station_name": "Szczecin Dunikowo",
@@ -61592,6 +62042,46 @@
       "location": [
         14.6674634,
         53.3907954
+      ],
+      "exact_location": true,
+      "single_track_platform": true
+    }
+  ],
+  "szczecin-goclaw": [
+    {
+      "station_name": "Szczecin Gocław",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "1",
+      "location": [
+        14.6020883,
+        53.4746307
+      ],
+      "exact_location": true,
+      "single_track_platform": true
+    }
+  ],
+  "szczecin-golecino": [
+    {
+      "station_name": "Szczecin Golęcino",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "1",
+      "location": [
+        14.5897822,
+        53.4644007
+      ],
+      "exact_location": true,
+      "single_track_platform": true
+    },
+    {
+      "station_name": "Szczecin Golęcino",
+      "operator": "PLK",
+      "platform": "2",
+      "track": "2",
+      "location": [
+        14.5897975,
+        53.4644388
       ],
       "exact_location": true,
       "single_track_platform": true
@@ -61721,6 +62211,82 @@
       "single_track_platform": false
     }
   ],
+  "szczecin-niebuszewo": [
+    {
+      "station_name": "Szczecin Niebuszewo",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "1",
+      "location": [
+        14.5543165,
+        53.4483955
+      ],
+      "exact_location": true,
+      "single_track_platform": false
+    },
+    {
+      "station_name": "Szczecin Niebuszewo",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "2",
+      "location": [
+        14.5543803,
+        53.4484988
+      ],
+      "exact_location": true,
+      "single_track_platform": false
+    },
+    {
+      "station_name": "Szczecin Niebuszewo",
+      "operator": "PLK",
+      "platform": "2",
+      "track": "4",
+      "location": [
+        14.5543688,
+        53.4485317
+      ],
+      "exact_location": false,
+      "single_track_platform": false
+    },
+    {
+      "station_name": "Szczecin Niebuszewo",
+      "operator": "PLK",
+      "platform": "2",
+      "track": "6",
+      "location": [
+        14.5543688,
+        53.4485317
+      ],
+      "exact_location": false,
+      "single_track_platform": false
+    }
+  ],
+  "szczecin-niemierzyn": [
+    {
+      "station_name": "Szczecin Niemierzyn",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "1",
+      "location": [
+        14.5319356,
+        53.4510358
+      ],
+      "exact_location": true,
+      "single_track_platform": true
+    },
+    {
+      "station_name": "Szczecin Niemierzyn",
+      "operator": "PLK",
+      "platform": "2",
+      "track": "2",
+      "location": [
+        14.531912,
+        53.4510733
+      ],
+      "exact_location": true,
+      "single_track_platform": true
+    }
+  ],
   "szczecin-podjuchy": [
     {
       "station_name": "Szczecin Podjuchy",
@@ -61759,6 +62325,58 @@
       "single_track_platform": false
     }
   ],
+  "szczecin-pogodno": [
+    {
+      "station_name": "Szczecin Pogodno",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "1",
+      "location": [
+        14.5233298,
+        53.4378023
+      ],
+      "exact_location": true,
+      "single_track_platform": false
+    },
+    {
+      "station_name": "Szczecin Pogodno",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "2",
+      "location": [
+        14.5231596,
+        53.4378118
+      ],
+      "exact_location": true,
+      "single_track_platform": false
+    }
+  ],
+  "szczecin-pomorzany": [
+    {
+      "station_name": "Szczecin Pomorzany",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "1",
+      "location": [
+        14.5300232,
+        53.4139364
+      ],
+      "exact_location": true,
+      "single_track_platform": true
+    },
+    {
+      "station_name": "Szczecin Pomorzany",
+      "operator": "PLK",
+      "platform": "2",
+      "track": "2",
+      "location": [
+        14.5299608,
+        53.4138974
+      ],
+      "exact_location": true,
+      "single_track_platform": true
+    }
+  ],
   "szczecin-port-centralny": [
     {
       "station_name": "Szczecin Port Centralny",
@@ -61785,6 +62403,110 @@
       "single_track_platform": false
     }
   ],
+  "szczecin-skolwin": [
+    {
+      "station_name": "Szczecin Skolwin",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "1",
+      "location": [
+        14.6147662,
+        53.5169436
+      ],
+      "exact_location": true,
+      "single_track_platform": false
+    },
+    {
+      "station_name": "Szczecin Skolwin",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "2",
+      "location": [
+        14.6146024,
+        53.5169317
+      ],
+      "exact_location": true,
+      "single_track_platform": false
+    }
+  ],
+  "szczecin-skolwin-polnocny": [
+    {
+      "station_name": "Szczecin Skolwin Północny",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "1",
+      "location": [
+        14.5887685,
+        53.5309748
+      ],
+      "exact_location": true,
+      "single_track_platform": true
+    },
+    {
+      "station_name": "Szczecin Skolwin Północny",
+      "operator": "PLK",
+      "platform": "2",
+      "track": "2",
+      "location": [
+        14.5887126,
+        53.5309517
+      ],
+      "exact_location": true,
+      "single_track_platform": true
+    }
+  ],
+  "szczecin-stolczyn": [
+    {
+      "station_name": "Szczecin Stołczyn",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "1",
+      "location": [
+        14.6149062,
+        53.494736
+      ],
+      "exact_location": true,
+      "single_track_platform": false
+    },
+    {
+      "station_name": "Szczecin Stołczyn",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "2",
+      "location": [
+        14.6147448,
+        53.4947244
+      ],
+      "exact_location": true,
+      "single_track_platform": false
+    }
+  ],
+  "szczecin-stolczyn-polnocny": [
+    {
+      "station_name": "Szczecin Stołczyn Północny",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "1",
+      "location": [
+        14.6148663,
+        53.5054113
+      ],
+      "exact_location": true,
+      "single_track_platform": true
+    },
+    {
+      "station_name": "Szczecin Stołczyn Północny",
+      "operator": "PLK",
+      "platform": "2",
+      "track": "2",
+      "location": [
+        14.6148084,
+        53.5054241
+      ],
+      "exact_location": true,
+      "single_track_platform": true
+    }
+  ],
   "szczecin-trzebusz": [
     {
       "station_name": "Szczecin Trzebusz",
@@ -61809,6 +62531,32 @@
       ],
       "exact_location": true,
       "single_track_platform": true
+    }
+  ],
+  "szczecin-turzyn": [
+    {
+      "station_name": "Szczecin Turzyn",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "1",
+      "location": [
+        14.5283788,
+        53.4291676
+      ],
+      "exact_location": true,
+      "single_track_platform": false
+    },
+    {
+      "station_name": "Szczecin Turzyn",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "2",
+      "location": [
+        14.5282296,
+        53.4291667
+      ],
+      "exact_location": true,
+      "single_track_platform": false
     }
   ],
   "szczecin-zalom": [
@@ -61925,6 +62673,32 @@
       ],
       "exact_location": true,
       "single_track_platform": true
+    }
+  ],
+  "szczecin-elechowa": [
+    {
+      "station_name": "Szczecin Żelechowa",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "1",
+      "location": [
+        14.5774931,
+        53.4592494
+      ],
+      "exact_location": true,
+      "single_track_platform": false
+    },
+    {
+      "station_name": "Szczecin Żelechowa",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "2",
+      "location": [
+        14.5773785,
+        53.4593136
+      ],
+      "exact_location": true,
+      "single_track_platform": false
     }
   ],
   "szczecin-ydowce": [
@@ -62917,25 +63691,25 @@
       "station_name": "Sól",
       "operator": "PLK",
       "platform": "1",
-      "track": "1",
-      "location": [
-        19.050786,
-        49.494357
-      ],
-      "exact_location": true,
-      "single_track_platform": false
-    },
-    {
-      "station_name": "Sól",
-      "operator": "PLK",
-      "platform": "1",
-      "track": "3",
+      "track": "",
       "location": [
         19.0507018,
         49.4946374
       ],
       "exact_location": false,
-      "single_track_platform": false
+      "single_track_platform": true
+    },
+    {
+      "station_name": "Sól",
+      "operator": "PLK",
+      "platform": "2",
+      "track": "",
+      "location": [
+        19.0507018,
+        49.4946374
+      ],
+      "exact_location": false,
+      "single_track_platform": true
     }
   ],
   "sol-kiczora": [
@@ -63365,6 +64139,18 @@
       "station_name": "Słomniki",
       "operator": "PLK",
       "platform": "1",
+      "track": "4",
+      "location": [
+        20.0637951,
+        50.2495843
+      ],
+      "exact_location": true,
+      "single_track_platform": true
+    },
+    {
+      "station_name": "Słomniki",
+      "operator": "PLK",
+      "platform": "2",
       "track": "2",
       "location": [
         20.0638795,
@@ -63376,7 +64162,7 @@
     {
       "station_name": "Słomniki",
       "operator": "PLK",
-      "platform": "1",
+      "platform": "2",
       "track": "1",
       "location": [
         20.0637307,
@@ -63384,18 +64170,6 @@
       ],
       "exact_location": true,
       "single_track_platform": false
-    },
-    {
-      "station_name": "Słomniki",
-      "operator": "PLK",
-      "platform": "2",
-      "track": "4",
-      "location": [
-        20.0637951,
-        50.2495843
-      ],
-      "exact_location": true,
-      "single_track_platform": true
     },
     {
       "station_name": "Słomniki",
@@ -63926,26 +64700,14 @@
     {
       "station_name": "Tarnowiec",
       "operator": "PLK",
-      "platform": "3",
+      "platform": "1",
       "track": "1",
       "location": [
         21.5778774,
         49.7362492
       ],
       "exact_location": false,
-      "single_track_platform": false
-    },
-    {
-      "station_name": "Tarnowiec",
-      "operator": "PLK",
-      "platform": "3",
-      "track": "3",
-      "location": [
-        21.5778774,
-        49.7362492
-      ],
-      "exact_location": false,
-      "single_track_platform": false
+      "single_track_platform": true
     }
   ],
   "tarnowiec-brzeski": [
@@ -66066,6 +66828,18 @@
       ],
       "exact_location": true,
       "single_track_platform": true
+    },
+    {
+      "station_name": "Tuły",
+      "operator": "PLK",
+      "platform": "2",
+      "track": "3",
+      "location": [
+        18.1003257,
+        50.8753983
+      ],
+      "exact_location": true,
+      "single_track_platform": true
     }
   ],
   "twarda-gora": [
@@ -66131,19 +66905,19 @@
         51.3602902
       ],
       "exact_location": true,
-      "single_track_platform": true
+      "single_track_platform": false
     },
     {
       "station_name": "Twardogóra",
       "operator": "PLK",
-      "platform": "2",
+      "platform": "1",
       "track": "2",
       "location": [
         17.4677645,
         51.3602356
       ],
       "exact_location": true,
-      "single_track_platform": true
+      "single_track_platform": false
     }
   ],
   "tworki": [
@@ -68345,25 +69119,25 @@
       "station_name": "Warszawa Rembertów",
       "operator": "PLK",
       "platform": "1",
-      "track": "3",
+      "track": "1",
       "location": [
-        21.1584736,
-        52.2570548
+        21.158478,
+        52.2571084
       ],
-      "exact_location": true,
-      "single_track_platform": false
+      "exact_location": false,
+      "single_track_platform": true
     },
     {
       "station_name": "Warszawa Rembertów",
       "operator": "PLK",
-      "platform": "1",
-      "track": "4",
+      "platform": "2",
+      "track": "2",
       "location": [
-        21.1584824,
-        52.2571764
+        21.158478,
+        52.2571084
       ],
-      "exact_location": true,
-      "single_track_platform": false
+      "exact_location": false,
+      "single_track_platform": true
     }
   ],
   "warszawa-salomea": [
@@ -68494,6 +69268,32 @@
       ],
       "exact_location": true,
       "single_track_platform": false
+    }
+  ],
+  "warszawa-ulrychow": [
+    {
+      "station_name": "Warszawa Ulrychów",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "1",
+      "location": [
+        20.9251482,
+        52.2405273
+      ],
+      "exact_location": false,
+      "single_track_platform": true
+    },
+    {
+      "station_name": "Warszawa Ulrychów",
+      "operator": "PLK",
+      "platform": "2",
+      "track": "2",
+      "location": [
+        20.9251482,
+        52.2405273
+      ],
+      "exact_location": false,
+      "single_track_platform": true
     }
   ],
   "warszawa-ursus": [
@@ -71134,10 +71934,10 @@
       "platform": "1",
       "track": "1",
       "location": [
-        20.5741079,
-        52.1859428
+        20.5761349,
+        52.1859836
       ],
-      "exact_location": false,
+      "exact_location": true,
       "single_track_platform": true
     },
     {
@@ -71146,10 +71946,10 @@
       "platform": "2",
       "track": "2",
       "location": [
-        20.5741079,
-        52.1859428
+        20.5721935,
+        52.1858767
       ],
-      "exact_location": false,
+      "exact_location": true,
       "single_track_platform": true
     }
   ],
@@ -73717,18 +74517,6 @@
     {
       "station_name": "Wyszków",
       "operator": "PLK",
-      "platform": "1",
-      "track": "5",
-      "location": [
-        21.4466076,
-        52.601731
-      ],
-      "exact_location": false,
-      "single_track_platform": true
-    },
-    {
-      "station_name": "Wyszków",
-      "operator": "PLK",
       "platform": "2",
       "track": "5",
       "location": [
@@ -74083,6 +74871,20 @@
       ],
       "exact_location": true,
       "single_track_platform": false
+    }
+  ],
+  "wagrowiec-poludniowy": [
+    {
+      "station_name": "Wągrowiec Południowy",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "1",
+      "location": [
+        17.2115036,
+        52.7991403
+      ],
+      "exact_location": false,
+      "single_track_platform": true
     }
   ],
   "wagry": [
@@ -75675,6 +76477,18 @@
       "station_name": "Zastów",
       "operator": "PLK",
       "platform": "1",
+      "track": "4",
+      "location": [
+        20.0690701,
+        50.1237784
+      ],
+      "exact_location": false,
+      "single_track_platform": true
+    },
+    {
+      "station_name": "Zastów",
+      "operator": "PLK",
+      "platform": "2",
       "track": "2",
       "location": [
         20.0691282,
@@ -75686,7 +76500,7 @@
     {
       "station_name": "Zastów",
       "operator": "PLK",
-      "platform": "1",
+      "platform": "2",
       "track": "1",
       "location": [
         20.0690364,
@@ -75694,18 +76508,6 @@
       ],
       "exact_location": true,
       "single_track_platform": false
-    },
-    {
-      "station_name": "Zastów",
-      "operator": "PLK",
-      "platform": "2",
-      "track": "4",
-      "location": [
-        20.0690701,
-        50.1237784
-      ],
-      "exact_location": false,
-      "single_track_platform": true
     },
     {
       "station_name": "Zastów",
@@ -76425,7 +77227,19 @@
         49.8708909
       ],
       "exact_location": true,
-      "single_track_platform": true
+      "single_track_platform": false
+    },
+    {
+      "station_name": "Zebrzydowice",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "10",
+      "location": [
+        18.6218565,
+        49.8707877
+      ],
+      "exact_location": true,
+      "single_track_platform": false
     },
     {
       "station_name": "Zebrzydowice",
@@ -76437,19 +77251,7 @@
         49.8715401
       ],
       "exact_location": false,
-      "single_track_platform": false
-    },
-    {
-      "station_name": "Zebrzydowice",
-      "operator": "PLK",
-      "platform": "2",
-      "track": "6",
-      "location": [
-        18.6216353,
-        49.8715401
-      ],
-      "exact_location": false,
-      "single_track_platform": false
+      "single_track_platform": true
     },
     {
       "station_name": "Zebrzydowice",
@@ -79726,7 +80528,7 @@
     {
       "station_name": "Łączna",
       "operator": "PLK",
-      "platform": "1",
+      "platform": "2",
       "track": "2",
       "location": [
         20.7984892,
@@ -79738,7 +80540,7 @@
     {
       "station_name": "Łączna",
       "operator": "PLK",
-      "platform": "2",
+      "platform": "3",
       "track": "4",
       "location": [
         20.7984417,
@@ -80209,6 +81011,18 @@
       "location": [
         17.2740364,
         52.2183733
+      ],
+      "exact_location": true,
+      "single_track_platform": true
+    },
+    {
+      "station_name": "Środa Wielkopolska",
+      "operator": "PLK",
+      "platform": "3",
+      "track": "4",
+      "location": [
+        17.27395,
+        52.2183109
       ],
       "exact_location": true,
       "single_track_platform": true
@@ -81816,6 +82630,20 @@
       "single_track_platform": false
     }
   ],
+  "ywiec-amfiteatr": [
+    {
+      "station_name": "Żywiec Amfiteatr",
+      "operator": "PLK",
+      "platform": "1",
+      "track": "1",
+      "location": [
+        19.2073386,
+        49.6796908
+      ],
+      "exact_location": false,
+      "single_track_platform": true
+    }
+  ],
   "ywiec-sporysz": [
     {
       "station_name": "Żywiec Sporysz",
@@ -81835,10 +82663,10 @@
       "platform": "1",
       "track": "3",
       "location": [
-        19.222331,
-        49.6763068
+        19.2223506,
+        49.6763477
       ],
-      "exact_location": false,
+      "exact_location": true,
       "single_track_platform": false
     }
   ],
