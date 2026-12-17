@@ -44784,8 +44784,8 @@
       "platform": "1",
       "track": "1",
       "location": [
-        21.5059251,
-        50.4342154
+        21.503091,
+        50.4321942
       ],
       "exact_location": true,
       "single_track_platform": true
@@ -47719,8 +47719,8 @@
       "platform": "2",
       "track": "1",
       "location": [
-        20.0035939,
-        49.3432545
+        20.0035873,
+        49.3432546
       ],
       "exact_location": true,
       "single_track_platform": false
