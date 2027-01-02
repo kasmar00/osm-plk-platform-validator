@@ -6696,10 +6696,10 @@
       "platform": "1",
       "track": "2",
       "location": [
-        18.3114072,
-        49.9258005
+        18.3116413,
+        49.9256095
       ],
-      "exact_location": false,
+      "exact_location": true,
       "single_track_platform": false
     },
     {
@@ -6708,10 +6708,10 @@
       "platform": "2",
       "track": "2",
       "location": [
-        18.3114072,
-        49.9258005
+        18.3116413,
+        49.9256095
       ],
-      "exact_location": false,
+      "exact_location": true,
       "single_track_platform": false
     },
     {
@@ -6720,10 +6720,10 @@
       "platform": "2",
       "track": "1",
       "location": [
-        18.3114072,
-        49.9258005
+        18.3115065,
+        49.9255661
       ],
-      "exact_location": false,
+      "exact_location": true,
       "single_track_platform": false
     }
   ],
@@ -28008,10 +28008,10 @@
       "platform": "1",
       "track": "1",
       "location": [
-        17.9950019,
-        54.1204547
+        17.9943023,
+        54.1209889
       ],
-      "exact_location": false,
+      "exact_location": true,
       "single_track_platform": true
     }
   ],
@@ -67643,8 +67643,8 @@
       "platform": "1",
       "track": "1",
       "location": [
-        16.8622511,
-        54.5782342
+        16.8622382,
+        54.5782322
       ],
       "exact_location": true,
       "single_track_platform": true
@@ -67655,8 +67655,8 @@
       "platform": "2",
       "track": "2",
       "location": [
-        16.8621947,
-        54.578193
+        16.8621775,
+        54.5781965
       ],
       "exact_location": true,
       "single_track_platform": false
@@ -67667,8 +67667,8 @@
       "platform": "2",
       "track": "4",
       "location": [
-        16.8620721,
-        54.578115
+        16.8620607,
+        54.5781141
       ],
       "exact_location": true,
       "single_track_platform": false
@@ -67681,10 +67681,10 @@
       "platform": "1",
       "track": "1",
       "location": [
-        16.8459003,
-        54.5798963
+        16.8455976,
+        54.5798202
       ],
-      "exact_location": true,
+      "exact_location": false,
       "single_track_platform": true
     }
   ],
